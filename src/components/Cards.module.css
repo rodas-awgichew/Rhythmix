@@ -1,0 +1,456 @@
+/* src/components/PlaylistCard.module.css */
+.previewTrack {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.previewTrack:hover {
+  color: #1db954;
+  font-weight: bold;
+}
+.card {
+    background: #111; /* dark card */
+    border: 2px solid #222;
+    border-radius: 12px;
+    width: 220px;
+    min-width: 180px;
+    text-align: center;
+    padding: 12px;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  }
+  
+  .card:hover {
+    border-color: #ffd700; /* golden border */
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.3);
+  }
+  
+  .thumbnail {
+    height: 160px;
+    /* background: linear-gradient(135deg, #333, #555); */
+    border-radius: 8px;
+    margin-bottom: 10px;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  .thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  }
+  .previewContainer {
+  width: 100%;
+  margin-top: 8px;
+}
+
+.previewContainer h5 {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+  color: #fcfbf7;
+}
+
+.tracksPreview {
+  list-style: none;
+  padding-left: 0;
+  font-size: 0.8rem;
+  max-height: 60px;   /* limit height to prevent overflow */
+  overflow-y: auto;
+  color: #fff;
+}
+
+.tracksPreview li {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+  .card h4 {
+    font-size: 1.1rem;
+    margin: 6px 0;
+    color: #ecebe6;
+  }
+  
+  .card p {
+    font-size: 0.9rem;
+    color: #bbb;
+  }
+  
+  /* Hover animation on text */
+  .card:hover h4 {
+    color: #fff;
+  }
+  
+  .card:hover p {
+    color: #ffd700;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .card {
+      width: 100%;
+    }
+    .thumbnail {
+      height: 200px;
+    }
+  }
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.95);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  
+
+/* TrackCard style */
+
+/* Cards.module.css */
+
+/* TrackCard Container */
+.trackCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.05); /* transparent card */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  color:#bbb;
+  box-shadow:2px 2px 10px #a69014a4;
+
+}
+
+.trackCard:hover {
+  transform: translateY(-2px);
+    box-shadow:2px 2px 10px #a69014;
+}
+
+/* Track Metadata */
+.trackMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.trackName {
+  font-weight: 600;
+  font-size: 16px;
+  color: #ffffff;
+  margin: 0;
+}
+
+.artistName {
+  font-size: 14px;
+  color: #ccc;
+  margin: 0;
+}
+
+.trackDuration {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Track Actions */
+.trackActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Play Button */
+.playBtn {
+  background-color: #ffd700;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 20px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.playBtn:hover {
+  background-color: #ffd900ca;
+}
+
+/* Favorite Button */
+.favoriteBtn {
+  background-color: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.favoriteBtn:hover {
+  background-color: #fff;
+  color: #1db954;
+  border-color: #1db954;
+}
+
+.downloadBtn{
+  background-color: #ffd700;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: rgb(22, 21, 21);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Optional: Responsive */
+@media (max-width: 600px) {
+  .trackCard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .trackActions {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+  
+
+
+
+  /* playlistDetails style */
+
+  .playlistContainer {
+  background-color: #000000;
+  padding: 2rem;
+  max-width: 100%;
+  margin: 0 auto; 
+  min-height: 100vh;
+  color:#faf8f8;
+}
+
+.playlistHeader {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.playlistHeader h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.playlistHeader p {
+  color: #555;
+  font-size: 1rem;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+/* Albums Grid */
+.albumsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.albumCard {
+  background-color: #1e1e2f;
+  padding: 1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 180px;
+  text-align: center;
+  color:#bbb;
+}
+
+.albumCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.albumCover {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.albumName {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #f0f0f0;
+}
+
+/* Responsive */
+@media (min-width: 640px) {
+  .albumCard {
+    width: 200px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .albumsGrid {
+    justify-content: flex-start;
+  }
+  .albumCard {
+    width: 220px;
+  }
+}
+
+
+
+/* AlbumDetail style */
+
+.albumContainer {
+  max-width:100%;
+  margin: 0 auto;
+  padding: 2rem;
+  color:#f1f3f5;
+  background-color: #000000;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.albumHeader img {
+  width: 200px;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.trackList {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+.trackList li {
+  background-color: #1d1b1b;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  color:#ccc;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.trackList li:hover {
+  background-color: #1d1b1ba9;
+  border: 2px solid #ffd700;
+  box-shadow: 2px 4px 10px #a69014;
+}
+
+.trackName {
+  text-decoration: none; /* removes underline */
+  color: #fff;          
+  font-weight: 600;
+}
+
+.trackName:hover {
+  color: #d1d5db; /* subtle lighter hover */
+}
+.audioPlayer {
+  margin-left: 1rem;
+}
+.playBtn{
+  background: #ffd700;
+  border: none;
+  color:#111 ;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s ease;
+}
+
+
+/* miniPlayer style */
+
+.miniPlayer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(22, 22, 22, 0.85); /* transparent dark */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  z-index: 1000;
+  gap: 1rem;
+}
+
+.trackInfo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.trackCover {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.trackName {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.artistName {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+}
+
+.progressContainer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 2;
+}
+
+.progressBar {
+  flex: 1;
+  cursor: pointer;
+}
+
+
+
