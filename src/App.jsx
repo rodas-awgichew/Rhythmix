@@ -6,7 +6,7 @@ import AlbumDetails from "./pages/AlbumDetails";
 import Header from "./components/Header";
 import MiniPlayer from "./components/MiniPlayer";
 import Login from "./pages/Login";
-import Callback from "./pages/Callback";
+import Callback from "./pages/callback";
 import Search from "./pages/Search";
 import Favorites from "./pages/Favorites";
 import RecentlyPlayed from "./pages/RecentlyPlayed";
