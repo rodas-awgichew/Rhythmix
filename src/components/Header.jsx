@@ -26,7 +26,7 @@ export default function Header() {
             ☰
           </button>
 
-          <h1 className={styles.appTitle}>Music App</h1>
+          <h1 className={styles.appTitle}>Rhythmix</h1>
 
           {/* Search Input inside header */}
           <div className={styles.searchContainer}>
