@@ -47,10 +47,6 @@ npm start
 - **Customize:** Adjust player settings to enhance your listening experience.
 
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
-
 ## Acknowledgments
 
 - Inspired by open-source music projects and community feedback.
